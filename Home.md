@@ -1,1 +1,5 @@
-Welcome to the tmtm_template wiki!
+# XP Template
+
+An Arma 3 mission template made in mind for TMTM.
+
+Browse the various pages on the right for documentation about the template.
